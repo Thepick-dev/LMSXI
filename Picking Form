@@ -1,0 +1,68 @@
+<!-- LMS XI - Ultra-Premium Minimalist Google Form Embed -->
+<div class="lmsxi-form-container">
+  <h1>LMS XI</h1>
+  <iframe 
+    src="https://docs.google.com/forms/d/e/1FAIpQLScku8g__y6-5kQ4pftYMlXFU5mfn7Q8q7KURo7X4OagOXYS9g/viewform?embedded=true" 
+    width="100%" 
+    height="950" 
+    frameborder="0" 
+    marginheight="0" 
+    marginwidth="0">
+    Loading…
+  </iframe>
+</div>
+
+<style>
+/* Container Styling */
+.lmsxi-form-container {
+  max-width: 720px;
+  margin: 60px auto;
+  padding: 45px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #f0f4f8, #d9e2ec);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+/* Hover Lift Effect */
+.lmsxi-form-container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 28px 60px rgba(0,0,0,0.18);
+}
+
+/* Heading Styling */
+.lmsxi-form-container h1 {
+  text-align: center;
+  font-weight: 800;
+  font-size: 32px;
+  color: #0f172a;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* Iframe Styling */
+.lmsxi-form-container iframe {
+  width: 100%;
+  height: 950px;
+  border-radius: 14px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Iframe Hover Shadow */
+.lmsxi-form-container iframe:hover {
+  box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+  transform: scale(1.005);
+}
+
+/* Optional: Subtle Card Glow Animation */
+@keyframes glow {
+  0%, 100% { box-shadow: 0 20px 40px rgba(0,0,0,0.12); }
+  50% { box-shadow: 0 24px 48px rgba(0,0,0,0.15); }
+}
+
+.lmsxi-form-container {
+  animation: glow 6s ease-in-out infinite;
+}
+</style>
